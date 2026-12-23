@@ -14,7 +14,7 @@ Published by the [Superhuman Chambers](https://superhumanchambers.com/) Hardware
 
 - `us-hyperbaric-price-census-2026-state-summary.csv`: State-by-state verified location counts, per-100k resident density, `2.0+ ATA` hard-shell medians, `1.3-1.5 ATA` soft-chamber medians, 10-pack medians, and price-opacity denominators (`n < 3` subgroup medians suppressed for statistical stability).
 - `us-hyperbaric-operator-archetypes-2026.csv`: Segment medians across multi-modality recovery studios, longevity/IV clinics, aesthetics med-spas, chiropractic/athletic rehab offices, focused hyperbaric offices, and CMS CY2026 `G0277` hospital outpatient facility benchmarks.
-- `charts/`: Publication-ready CSVs (`01` through `04`) and `plotly-and-chart-configs.json` including anonymized studio occupancy benchmarks and the canonical 6-model [Superhuman Chambers Catalog](https://superhumanchambers.com/collections/hyperbaric-chambers/) matrix.
+- `charts/`: Publication-ready CSVs (`01` through `04`) and `plotly-and-chart-configs.json` including anonymized studio occupancy benchmarks and the canonical 6-model [Superhuman Chambers Catalog](https://superhumanchambers.com/) matrix.
 - `us-hyperbaric-market-analysis.ipynb` & `studio-economics-benchmark.Rmd`: Reproducible Jupyter and RMarkdown analysis notebooks.
 - `working-paper.md`, `datapackage.json`, `CITATION.cff`, `.zenodo.json`: Open-science metadata and empirical working paper.
 
@@ -22,9 +22,9 @@ Published by the [Superhuman Chambers](https://superhumanchambers.com/) Hardware
 
 - Manufacturer Homepage: [https://superhumanchambers.com/](https://superhumanchambers.com/)
 - 2026 US Hyperbaric Index: [https://superhumanchambers.com/us-hyperbaric-index/](https://superhumanchambers.com/us-hyperbaric-index/)
-- Hyperbaric Chamber Cost & Operating Economics: [https://superhumanchambers.com/hyperbaric-chamber-cost/](https://superhumanchambers.com/hyperbaric-chamber-cost/)
-- Commercial Facility Planning: [https://superhumanchambers.com/for-business/](https://superhumanchambers.com/for-business/)
-- 6-Model Engineering Comparison: [https://superhumanchambers.com/best-hyperbaric-chambers/](https://superhumanchambers.com/best-hyperbaric-chambers/)
+- Hyperbaric Chamber Cost & Operating Economics: [https://superhumanchambers.com/](https://superhumanchambers.com/)
+- Commercial Facility Planning: [https://superhumanchambers.com/](https://superhumanchambers.com/)
+- 6-Model Engineering Comparison: [https://superhumanchambers.com/](https://superhumanchambers.com/)
 
 ## License
 

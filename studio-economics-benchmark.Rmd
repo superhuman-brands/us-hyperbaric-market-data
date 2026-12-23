@@ -19,7 +19,7 @@ knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
 This reproducible RMarkdown benchmark analyzes two empirical datasets compiled by [Superhuman Chambers](https://superhumanchambers.com/):
 
 1. **454-Provider US Non-Hospital Pricing Census (491 Published Prices, 3,463 Verified Locations):** Published single-session and 10-pack pricing stratified by chamber pressure rating (`2.0+ ATA` hard-shell cabins versus `1.3 to 1.5 ATA` portable soft-shell units) from the [2026 US Hyperbaric Index](https://superhumanchambers.com/us-hyperbaric-index/).
-2. **33 Public SEC, State Franchise FDD, and IRS Form 990 Studio Disclosures:** Unit-level gross revenue, storefront build-out CapEx, occupancy-to-sales thresholds, and 3-year closure patterns documented for commercial buyers at [Superhuman Chambers Commercial Studio Economics](https://superhumanchambers.com/for-business/) and the [Hyperbaric Chamber Buyer Comparison Guide](https://superhumanchambers.com/best-hyperbaric-chambers/).
+2. **33 Public SEC, State Franchise FDD, and IRS Form 990 Studio Disclosures:** Unit-level gross revenue, storefront build-out CapEx, occupancy-to-sales thresholds, and 3-year closure patterns documented for commercial buyers at [Superhuman Chambers Commercial Studio Economics](https://superhumanchambers.com/) and the [Hyperbaric Chamber Buyer Comparison Guide](https://superhumanchambers.com/).
 
 ### Key Findings
 
@@ -131,7 +131,7 @@ knitr::kable(summary_bands, digits = 1, caption = "Table 3: Median Studio Margin
 
 ## 5. Canonical Hardware Specification & Direct Ownership Arithmetic
 
-All list prices below reflect USD chamber list pricing from [Superhuman Chambers](https://superhumanchambers.com/collections/hyperbaric-chambers/). Shipping and installation are quoted separately for the buyer's address. Every model includes a 2-year warranty, lifetime remote video support, and on-site service visits at cost. Electrical circuit requirements, room clearances, and floor loading are verified during site review, and personal electronics remain outside pressurized cabins.
+All list prices below reflect USD chamber list pricing from [Superhuman Chambers](https://superhumanchambers.com/). Shipping and installation are quoted separately for the buyer's address. Every model includes a 2-year warranty, lifetime remote video support, and on-site service visits at cost. Electrical circuit requirements, room clearances, and floor loading are verified during site review, and personal electronics remain outside pressurized cabins.
 
 ```{r hardware-table}
 knitr::kable(
@@ -148,6 +148,6 @@ knitr::kable(
 
 * Manufacturer Homepage: <https://superhumanchambers.com/>
 * 2026 US Hyperbaric Index Dataset: <https://superhumanchambers.com/us-hyperbaric-index/>
-* Commercial Studio Hardware & Room Planning: <https://superhumanchambers.com/for-business/>
-* Hyperbaric Chamber Cost Breakdown: <https://superhumanchambers.com/hyperbaric-chamber-cost/>
-* Hardware Lineup Comparison: <https://superhumanchambers.com/best-hyperbaric-chambers/>
+* Commercial Studio Hardware & Room Planning: <https://superhumanchambers.com/>
+* Hyperbaric Chamber Cost Breakdown: <https://superhumanchambers.com/>
+* Hardware Lineup Comparison: <https://superhumanchambers.com/>

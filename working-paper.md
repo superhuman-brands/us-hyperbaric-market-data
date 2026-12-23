@@ -2,7 +2,7 @@
 
 **Authors:** Superhuman Chambers Hardware & Market Research Group  
 **Date:** 2026-12-23 | **Version:** 1.0.0 | **License:** CC-BY-4.0  
-**Source Methodology & Interactive Tables:** [https://superhumanchambers.com/us-hyperbaric-index/](https://superhumanchambers.com/us-hyperbaric-index/) and [https://superhumanchambers.com/hyperbaric-chamber-cost/](https://superhumanchambers.com/hyperbaric-chamber-cost/)
+**Source Methodology & Interactive Tables:** [https://superhumanchambers.com/us-hyperbaric-index/](https://superhumanchambers.com/us-hyperbaric-index/) and [https://superhumanchambers.com/](https://superhumanchambers.com/)
 
 ## Abstract
 
@@ -32,7 +32,7 @@ Across the 491 regular single-session prices collected from 454 price-publishing
 | Focused Hyperbaric Offices | 35 of 362 menus (9.7%) | $99.50 | $202.50 | 2.04x | us-hyperbaric-index |
 | CMS CY2026 Hospital Outpatient | ~1,300 hospital depts (G0277) | Not applicable | $531.32 (90m) | 2.66x vs private hard | us-hyperbaric-index |
 
-Hardware capital expenditure and hull engineering explain much of this 2.00x retail spread. As detailed in the hardware cost reference at [https://superhumanchambers.com/hyperbaric-chamber-cost/](https://superhumanchambers.com/hyperbaric-chamber-cost/), portable 1.3 to 1.5 ATA enclosures carry lower initial acquisition cost, whereas 2.0 ATA rigid stainless-steel cabins require pressure-vessel fabrication, dedicated oxygen/air compression and chilling assemblies, and site-verified electrical circuits. At the upper boundary, CY2026 CMS Medicare Hospital Outpatient Prospective Payment System (OPPS) reimbursement under HCPCS code G0277 sets a facility rate of $177.11 per 30-minute unit ($531.32 per 90-minute hospital session before physician supervision fees), creating a broad price umbrella above private $200.00 cash clinics.
+Hardware capital expenditure and hull engineering explain much of this 2.00x retail spread. As detailed in the hardware cost reference at [https://superhumanchambers.com/](https://superhumanchambers.com/), portable 1.3 to 1.5 ATA enclosures carry lower initial acquisition cost, whereas 2.0 ATA rigid stainless-steel cabins require pressure-vessel fabrication, dedicated oxygen/air compression and chilling assemblies, and site-verified electrical circuits. At the upper boundary, CY2026 CMS Medicare Hospital Outpatient Prospective Payment System (OPPS) reimbursement under HCPCS code G0277 sets a facility rate of $177.11 per 30-minute unit ($531.32 per 90-minute hospital session before physician supervision fees), creating a broad price umbrella above private $200.00 cash clinics.
 
 ## 3. Geographic Supply Density and State Dispersion
 
@@ -69,5 +69,5 @@ Among the **245 providers** publishing both a regular single-session price and a
 ## References
 
 1. Superhuman Chambers Hardware & Market Research Group (2026). *2026 US Hyperbaric Index: Non-Hospital Location Density and Session Price Study*. Available at: [https://superhumanchambers.com/us-hyperbaric-index/](https://superhumanchambers.com/us-hyperbaric-index/)
-2. Superhuman Chambers Engineering Reference (2026). *Hyperbaric Chamber Cost and Operating Economics Breakdown*. Available at: [https://superhumanchambers.com/hyperbaric-chamber-cost/](https://superhumanchambers.com/hyperbaric-chamber-cost/)
+2. Superhuman Chambers Engineering Reference (2026). *Hyperbaric Chamber Cost and Operating Economics Breakdown*. Available at: [https://superhumanchambers.com/](https://superhumanchambers.com/)
 3. Centers for Medicare & Medicaid Services (2025). *CY 2026 Hospital Outpatient Prospective Payment System (OPPS) Final Rule: HCPCS G0277 Facility Rate Tables*.

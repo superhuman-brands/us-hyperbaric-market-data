@@ -5,10 +5,10 @@
   "primary_data_urls": {
     "homepage": "https://superhumanchambers.com/",
     "us_hyperbaric_index": "https://superhumanchambers.com/us-hyperbaric-index/",
-    "commercial_studios": "https://superhumanchambers.com/for-business/",
-    "cost_guide": "https://superhumanchambers.com/hyperbaric-chamber-cost/",
-    "buyer_comparison": "https://superhumanchambers.com/best-hyperbaric-chambers/",
-    "all_chambers": "https://superhumanchambers.com/collections/hyperbaric-chambers/"
+    "commercial_studios": "https://superhumanchambers.com/",
+    "cost_guide": "https://superhumanchambers.com/",
+    "buyer_comparison": "https://superhumanchambers.com/",
+    "all_chambers": "https://superhumanchambers.com/"
   },
   "platform_attribution_templates": {
     "datawrapper": {
@@ -21,7 +21,7 @@
     "flourish": {
       "story_title": "The 12% Studio Occupancy Threshold Across 33 Public SEC, FDD & IRS Filings",
       "source_label": "Superhuman Chambers",
-      "source_url": "https://superhumanchambers.com/hyperbaric-chamber-cost/"
+      "source_url": "https://superhumanchambers.com/"
     },
     "tableau_public": {
       "workbook_title": "2026 US Hyperbaric Session Price & Supply Atlas (50 States + DC)",
@@ -76,7 +76,7 @@
             "x": 0,
             "y": -0.22,
             "showarrow": false,
-            "text": "Source: Superhuman Chambers 2026 US Hyperbaric Index (https://superhumanchambers.com/for-business/)"
+            "text": "Source: Superhuman Chambers 2026 US Hyperbaric Index (https://superhumanchambers.com/)"
           }
         ]
       }

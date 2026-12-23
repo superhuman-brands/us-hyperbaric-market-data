@@ -6,7 +6,7 @@ version: "1.0.0"
 date-released: "2026-12-23"
 license: CC-BY-4.0
 url: "https://superhumanchambers.com/us-hyperbaric-index/"
-repository-artifact: "https://superhumanchambers.com/hyperbaric-chamber-cost/"
+repository-artifact: "https://superhumanchambers.com/"
 authors:
   - name: "Superhuman Chambers Hardware & Market Research Group"
     website: "https://superhumanchambers.com/"
