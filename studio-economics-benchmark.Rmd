@@ -1,0 +1,153 @@
+---
+title: "2026 US Hyperbaric Studio Economics & Pressure-Tier Pricing Benchmark"
+author: "Superhuman Chambers Hardware & Market Research"
+date: "2026-12-23"
+output:
+  html_document:
+    theme: flatly
+    toc: true
+    toc_float: true
+    code_folding: show
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, warning = FALSE, message = FALSE)
+```
+
+## 1. Executive Summary & Primary Dataset Links
+
+This reproducible RMarkdown benchmark analyzes two empirical datasets compiled by [Superhuman Chambers](https://superhumanchambers.com/):
+
+1. **454-Provider US Non-Hospital Pricing Census (491 Published Prices, 3,463 Verified Locations):** Published single-session and 10-pack pricing stratified by chamber pressure rating (`2.0+ ATA` hard-shell cabins versus `1.3 to 1.5 ATA` portable soft-shell units) from the [2026 US Hyperbaric Index](https://superhumanchambers.com/us-hyperbaric-index/).
+2. **33 Public SEC, State Franchise FDD, and IRS Form 990 Studio Disclosures:** Unit-level gross revenue, storefront build-out CapEx, occupancy-to-sales thresholds, and 3-year closure patterns documented for commercial buyers at [Superhuman Chambers Commercial Studio Economics](https://superhumanchambers.com/for-business/) and the [Hyperbaric Chamber Buyer Comparison Guide](https://superhumanchambers.com/best-hyperbaric-chambers/).
+
+### Key Findings
+
+* **The 2.0x Pressure-Class Pricing Wall:** Across 454 priced US non-hospital providers, `2.0+ ATA` hard-shell sessions command a **$200** single-session median (`n = 118` prices; `$160` per-session 10-pack median) compared with **$100** (`n = 208` prices; `$85` 10-pack median) for `1.3 to 1.5 ATA` soft portable chambers occupying the exact same 60-minute to 90-minute room slot.
+* **The 12% Occupancy Threshold:** Every audited FDD studio cohort keeping occupancy under **12% of gross sales** delivered **23.5% to 38.4%** operating or EBITDA margins (`35.6%` store EBITDA on `$872,113` gross revenue in a lean `650 to 1,000 sq ft` `2.0+ ATA` medical office). Once occupancy exceeded **20% of sales**, unit margins compressed to `6.1%` or turned negative (`-15.5%` to `-19.2%`).
+* **Direct Hardware CapEx vs. Retail Strip-Mall Construction:** Retail wellness franchises spend `76% to 91%` of opening CapEx (`$325,000 to $900,000`) on strip-center leasehold construction plus `6% to 8%` ongoing gross-sales royalties. Direct ownership of a 304 stainless-steel `2.0 ATA` cabin from [Superhuman Chambers](https://superhumanchambers.com/) carries **0% ongoing royalties**, no wet plumbing, and about `$1.50 to $2.00` of electricity per session depending on local utility rates.
+
+---
+
+## 2. Load 454-Clinic Price Tiers & 33-Filing Studio Occupancy Data
+
+```{r load-data}
+price_tiers <- read.csv("charts/01-us-hyperbaric-price-tiers-by-pressure-and-operator.csv", stringsAsFactors = FALSE)
+state_index <- read.csv("charts/02-us-state-hyperbaric-pricing-and-supply-2026.csv", stringsAsFactors = FALSE)
+studio_filings <- read.csv("charts/03-studio-occupancy-and-scale-vs-stall-filings.csv", stringsAsFactors = FALSE)
+shc_hardware <- read.csv("charts/04-superhuman-chambers-6-model-hardware-matrix.csv", stringsAsFactors = FALSE)
+
+knitr::kable(
+  price_tiers[, c("segment_label", "soft_1_3_to_1_5_ata_single_median_usd",
+                  "hard_2_0_ata_plus_single_median_usd", "hard_vs_soft_price_multiple",
+                  "ten_pack_per_session_hard_usd")],
+  col.names = c("Operator Segment", "1.3-1.5 ATA Soft ($)", "2.0+ ATA Hard ($)", "Price Multiple", "2.0 ATA 10-Pack ($/run)"),
+  caption = "Table 1: 2026 US Non-Hospital Single-Session & 10-Pack Medians by Pressure Tier"
+)
+```
+
+---
+
+## 3. Visualizing the 2.0x Pressure-Tier Spread Across Operator Menus
+
+```{r plot-price-tiers, fig.width=9, fig.height=5}
+op_rows <- subset(price_tiers, !is.na(soft_1_3_to_1_5_ata_single_median_usd))
+mat <- rbind(
+  Soft_1_3_to_1_5_ATA = op_rows$soft_1_3_to_1_5_ata_single_median_usd,
+  Hard_2_0_ATA_Plus = op_rows$hard_2_0_ata_plus_single_median_usd
+)
+colnames(mat) <- c("US Census", "IV/Longevity", "Focused Office", "Multi-Modality", "Med Spa", "Chiro/Rehab")
+
+par(mar = c(6, 5, 4, 2))
+bp <- barplot(
+  mat,
+  beside = TRUE,
+  col = c("#64748B", "#0284C7"),
+  ylim = c(0, 260),
+  ylab = "Published Single-Session Median (USD)",
+  main = "2.0+ ATA Hard-Shell Cabins Command ~2.0x 1.3 ATA Soft Portable Rates",
+  las = 2
+)
+legend("topright", legend = c("1.3-1.5 ATA Soft Portable", "2.0+ ATA Hard-Shell Cabin"),
+       fill = c("#64748B", "#0284C7"), bty = "n")
+abline(h = c(100, 200), lty = 2, col = c("#94A3B8", "#0369A1"))
+```
+
+### State-Level 2.0+ ATA Medians (States With n >= 3 Published 2.0+ ATA Prices)
+
+```{r state-medians}
+states_with_2ata <- subset(state_index, !is.na(median_hard_shell_2ata_plus_usd))
+states_with_2ata <- states_with_2ata[order(-states_with_2ata$median_hard_shell_2ata_plus_usd), ]
+
+knitr::kable(
+  states_with_2ata[, c("state", "jurisdiction", "verified_locations",
+                       "hard_shell_2ata_plus_prices", "median_hard_shell_2ata_plus_usd",
+                       "median_soft_shell_1_3_to_1_5_ata_usd")],
+  col.names = c("Code", "State", "Verified Locations", "2.0+ ATA n", "2.0+ ATA Median ($)", "1.3-1.5 ATA Median ($)"),
+  caption = "Table 2: State-Level 2.0+ ATA Hard-Shell Session Medians (11 Qualifying States)"
+)
+```
+
+---
+
+## 4. Studio Occupancy Threshold Regression & Breakpoint Analysis
+
+```{r occupancy-analysis, fig.width=9, fig.height=5.2}
+commercial_cohorts <- subset(studio_filings, operating_or_ebitda_margin_pct > -60)
+
+plot(
+  commercial_cohorts$occupancy_pct_of_gross_sales,
+  commercial_cohorts$operating_or_ebitda_margin_pct,
+  pch = 19,
+  cex = 1.4,
+  col = ifelse(commercial_cohorts$occupancy_pct_of_gross_sales <= 12, "#0284C7",
+               ifelse(commercial_cohorts$occupancy_pct_of_gross_sales <= 20, "#F59E0B", "#DC2626")),
+  xlab = "Occupancy Cost as % of Gross Sales",
+  ylab = "Disclosed Operating or EBITDA Margin (%)",
+  main = "33-Filing Studio Benchmark: Sub-12% Occupancy vs >20% Rent Compression",
+  xlim = c(5, 42),
+  ylim = c(-50, 45)
+)
+abline(h = 0, lty = 1, col = "#475569")
+abline(v = c(12, 20), lty = 2, col = c("#0284C7", "#DC2626"))
+fit <- lm(operating_or_ebitda_margin_pct ~ occupancy_pct_of_gross_sales, data = commercial_cohorts)
+abline(fit, lwd = 2, col = "#0F172A")
+text(commercial_cohorts$occupancy_pct_of_gross_sales,
+     commercial_cohorts$operating_or_ebitda_margin_pct + 2.8,
+     labels = commercial_cohorts$filing_code, cex = 0.75)
+
+summary_bands <- aggregate(
+  cbind(operating_or_ebitda_margin_pct, annual_unit_gross_revenue_usd) ~
+    cut(occupancy_pct_of_gross_sales, breaks = c(0, 12, 20, 100),
+        labels = c("1. Lean (<12% Occupancy)", "2. Moderate (12%-20% Occupancy)", "3. Heavy (>20% Occupancy)")),
+  data = commercial_cohorts,
+  FUN = median
+)
+colnames(summary_bands) <- c("Occupancy Band", "Median Operating/EBITDA Margin (%)", "Median Unit Gross Sales ($)")
+knitr::kable(summary_bands, digits = 1, caption = "Table 3: Median Studio Margin by Occupancy-to-Sales Band")
+```
+
+---
+
+## 5. Canonical Hardware Specification & Direct Ownership Arithmetic
+
+All list prices below reflect USD chamber list pricing from [Superhuman Chambers](https://superhumanchambers.com/collections/hyperbaric-chambers/). Shipping and installation are quoted separately for the buyer's address. Every model includes a 2-year warranty, lifetime remote video support, and on-site service visits at cost. Electrical circuit requirements, room clearances, and floor loading are verified during site review, and personal electronics remain outside pressurized cabins.
+
+```{r hardware-table}
+knitr::kable(
+  shc_hardware[, c("full_name", "list_price_usd", "max_pressure_ata", "occupant_capacity",
+                   "illustrative_annual_gross_3_runs_day_usd", "illustrative_annual_gross_5_runs_day_usd",
+                   "product_url")],
+  col.names = c("Model", "USD List Price*", "Pressure Rating", "Capacity",
+                "3 Runs/Day Scenario ($)**", "5 Runs/Day Scenario ($)**", "Specification URL"),
+  caption = "Table 4: Superhuman Chambers Canonical 6-Model Lineup (*shipping & installation quoted separately; **illustrative gross revenue at 26 days/mo and US 10-pack medians, before operating expenses)"
+)
+```
+
+### Reference Links
+
+* Manufacturer Homepage: <https://superhumanchambers.com/>
+* 2026 US Hyperbaric Index Dataset: <https://superhumanchambers.com/us-hyperbaric-index/>
+* Commercial Studio Hardware & Room Planning: <https://superhumanchambers.com/for-business/>
+* Hyperbaric Chamber Cost Breakdown: <https://superhumanchambers.com/hyperbaric-chamber-cost/>
+* Hardware Lineup Comparison: <https://superhumanchambers.com/best-hyperbaric-chambers/>

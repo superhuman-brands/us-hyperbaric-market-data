@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset or working paper, please cite it using the metadata below."
+title: "2026 US Commercial Hyperbaric Session Price and Pressure-Tier Census Across 454 Non-Hospital Providers"
+type: dataset
+version: "1.0.0"
+date-released: "2026-12-23"
+license: CC-BY-4.0
+url: "https://superhumanchambers.com/us-hyperbaric-index/"
+repository-artifact: "https://superhumanchambers.com/hyperbaric-chamber-cost/"
+authors:
+  - name: "Superhuman Chambers Hardware & Market Research Group"
+    website: "https://superhumanchambers.com/"
+keywords:
+  - "hyperbaric chamber"
+  - "session pricing"
+  - "2.0 ATA"
+  - "1.3 ATA"
+  - "price transparency"
+abstract: >-
+  Descriptive state-level and operator-archetype price census covering 491 regular single-session walk-in prices
+  published by 454 non-hospital US hyperbaric providers across 49 states as of November 13, 2026, alongside a
+  469-provider rigid-enclosure price-transparency audit.
+repository-code: "https://github.com/superhuman-brands/us-hyperbaric-market-data"

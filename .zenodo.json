@@ -1,0 +1,34 @@
+{
+  "upload_type": "dataset",
+  "publication_date": "2026-12-23",
+  "title": "2026 US Commercial Hyperbaric Session Price and Pressure-Tier Census Across 454 Non-Hospital Providers",
+  "creators": [
+    {
+      "name": "Superhuman Chambers Hardware & Market Research Group",
+      "affiliation": "Superhuman Chambers (Cupertino, CA)"
+    }
+  ],
+  "description": "State-level and operator-archetype descriptive dataset recording 491 published regular single-session hyperbaric walk-in prices across 454 non-hospital US providers as of November 13, 2026, stratified by enclosure pressure rating (1.3 to 1.5 ATA portable soft chambers versus 2.0+ ATA rigid cabins), 10-session package discounting, and public price disclosure rates across 469 reviewed rigid-chamber providers. Full methodology is documented at https://superhumanchambers.com/us-hyperbaric-index/ and https://superhumanchambers.com/hyperbaric-chamber-cost/.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "hyperbaric chamber pricing",
+    "US Hyperbaric Index",
+    "2.0 ATA",
+    "1.3 ATA",
+    "non-hospital wellness market",
+    "price transparency"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://superhumanchambers.com/us-hyperbaric-index/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-report"
+    },
+    {
+      "identifier": "https://superhumanchambers.com/hyperbaric-chamber-cost/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-technicalnote"
+    }
+  ]
+}

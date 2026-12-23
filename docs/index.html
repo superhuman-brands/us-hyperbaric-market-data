@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 US Hyperbaric Session Price &amp; Pressure-Tier Census (454 Providers) | Open Dataset</title>
+  <meta name="description" content="CC-BY-4.0 open dataset covering 3,669 verified non-hospital US hyperbaric locations and 491 single-session prices across 454 providers in 50 states and DC.">
+  <link rel="canonical" href="https://superhuman-brands.github.io/us-hyperbaric-market-data/">
+  <style>
+:root {
+  --bg: #0b1020;
+  --panel: #121a30;
+  --panel-alt: #17223d;
+  --text: #eef2ff;
+  --muted: #aab6d3;
+  --accent: #38bdf8;
+  --accent-strong: #0ea5e9;
+  --border: #263457;
+  --ok: #34d399;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+header {
+  background: linear-gradient(135deg, #0f172a 0%, #172554 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 2.75rem 1.5rem 2.25rem;
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.eyebrow {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  margin-bottom: 0.85rem;
+}
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: 2.1rem;
+  line-height: 1.2;
+}
+h2 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.38rem;
+  color: #f8fafc;
+}
+p, li { color: var(--muted); }
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.35);
+}
+a:hover {
+  color: #7dd3fc;
+  border-bottom-color: #7dd3fc;
+}
+main { padding: 2rem 1.5rem 3.5rem; }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.35rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+.stat {
+  background: var(--panel-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem 1.15rem;
+}
+.stat .k {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+.stat .v {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 0.25rem;
+}
+.table-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+th, td {
+  text-align: left;
+  padding: 0.68rem 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+th {
+  background: var(--panel-alt);
+  color: #f1f5f9;
+  font-weight: 600;
+}
+td { color: #dbe4ff; }
+code, pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+code {
+  background: rgba(15, 23, 42, 0.7);
+  padding: 0.15rem 0.4rem;
+  border-radius: 5px;
+  color: #bae6fd;
+}
+pre {
+  background: #090d1a;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem;
+  overflow-x: auto;
+  color: #e2e8f0;
+}
+.calc-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+}
+.calc-row label {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.84rem;
+  color: var(--muted);
+  gap: 0.3rem;
+}
+.calc-row input, .calc-row select {
+  background: #090d1a;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.5rem 0.7rem;
+  border-radius: 7px;
+  font-size: 0.95rem;
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 1.75rem 1.5rem 2.5rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="eyebrow">Open Empirical Dataset &bull; CC-BY-4.0 &bull; v1.0.0</span>
+      <h1>2026 US Non-Hospital Hyperbaric Session Price &amp; Pressure-Tier Census</h1>
+      <p>
+        Reproducible state-level and operator-segment dataset auditing 3,669 verified US locations and 454 price-publishing providers, compiled by
+        <a href="https://superhumanchambers.com/">Superhuman Chambers</a>. Full methodology:
+        <a href="https://superhumanchambers.com/us-hyperbaric-index/">2026 US Hyperbaric Index</a>.
+      </p>
+      <div class="grid-3">
+        <div class="stat">
+          <div class="k">1.3-1.5 ATA Soft Median</div>
+          <div class="v">$100.00 USD (n = 208)</div>
+        </div>
+        <div class="stat">
+          <div class="k">2.0+ ATA Hard-Shell Median</div>
+          <div class="v">$200.00 USD (n = 118)</div>
+        </div>
+        <div class="stat">
+          <div class="k">Unpriced Rigid Operators</div>
+          <div class="v">56.7% (266 / 469)</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>1. Operator Segment &amp; Pressure-Tier Price Bifurcation</h2>
+      <p>
+        Across 491 regular walk-in single-session prices, rigid 2.0+ ATA stainless-steel and hard-shell enclosures command 2.00x the national median of 1.3 to 1.5 ATA portable soft chambers. Hardware acquisition and operating cost drivers are detailed in the
+        <a href="https://superhumanchambers.com/hyperbaric-chamber-cost/">Hyperbaric Chamber Cost Reference</a>,
+        <a href="https://superhumanchambers.com/for-business/">Commercial Facility ROI Guide</a>, and
+        <a href="https://superhumanchambers.com/">https://superhumanchambers.com/</a>.
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Operator Archetype</th>
+              <th>Sample Coverage</th>
+              <th>1.3-1.5 ATA Soft Median</th>
+              <th>2.0+ ATA Hard Median</th>
+              <th>Hard / Soft Multiple</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>All US Non-Hospital Providers</strong></td><td>454 providers / 491 prices</td><td>$100.00 (n = 208)</td><td>$200.00 (n = 118)</td><td>2.00x</td></tr>
+            <tr><td>Multi-Modality Recovery Studios</td><td>145 of 362 menus (40.1%)</td><td>$100.00</td><td>$189.50</td><td>1.90x</td></tr>
+            <tr><td>IV, Peptide &amp; Longevity Clinics</td><td>67 of 362 menus (18.5%)</td><td>$110.00</td><td>$225.00</td><td>2.05x</td></tr>
+            <tr><td>Aesthetics &amp; Med-Spa Add-Ons</td><td>56 of 454 clinics (12.3%)</td><td>$95.00</td><td>$177.50</td><td>1.87x</td></tr>
+            <tr><td>Chiropractic &amp; Athletic Rehab</td><td>48 of 362 menus (13.3%)</td><td>$100.00</td><td>$175.00</td><td>1.75x</td></tr>
+            <tr><td>Focused Hyperbaric Offices</td><td>35 of 362 menus (9.7%)</td><td>$99.50</td><td>$202.50</td><td>2.04x</td></tr>
+            <tr><td>CMS CY2026 Hospital Outpatient (G0277)</td><td>~1,300 hospital departments</td><td>Not applicable</td><td>$531.32 (90 min)</td><td>2.66x vs private hard</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>2. Canonical 6-Model Direct Hardware Benchmark</h2>
+      <p>
+        Compare direct commercial hardware capital expenditure (zero ongoing franchise royalties; USD base list prices, shipping and installation quoted separately by address) across the
+        <a href="https://superhumanchambers.com/collections/hyperbaric-chambers/">Superhuman Chambers Collection</a>,
+        the <a href="https://superhumanchambers.com/best-hyperbaric-chambers/">Best Hyperbaric Chambers Guide</a>,
+        and <a href="https://superhumanchambers.com/">Superhuman Chambers</a>:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Max Pressure</th>
+              <th>Occupants</th>
+              <th>Architecture</th>
+              <th>USD Base List</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Superhuman S1</td><td>1.3 / 1.4 / 1.5 ATA</td><td>1</td><td>Portable seated soft chamber (~170 cm)</td><td>$14,900</td></tr>
+            <tr><td>Superhuman L1</td><td>2.0 ATA</td><td>1</td><td>Hard lie-flat 3 mm 304 stainless-steel capsule (87 to 91 in)</td><td>$49,900</td></tr>
+            <tr><td>Superhuman X</td><td>2.0 ATA</td><td>1</td><td>Hard seated modular two-half 304 stainless cabin (~31.5 to 32 in doorway, 575 kg)</td><td>$79,900</td></tr>
+            <tr><td>Superhuman T2</td><td>2.0 ATA</td><td>2</td><td>2-person walk-in hard-shell 304 stainless cabin (81.5 x 63.5 x 69 in)</td><td>$99,900</td></tr>
+            <tr><td>Superhuman X2</td><td>2.0 ATA</td><td>2</td><td>2-person seated hard-shell 304 stainless cabin</td><td>$109,900</td></tr>
+            <tr><td>Superhuman T4</td><td>2.0 ATA</td><td>4</td><td>4-person walk-in commercial 4 mm 304 stainless cabin (99 x 67 x 68.5 in)</td><td>$129,900</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. All 50 States &amp; DC Non-Hospital Hyperbaric Supply and Pricing Table</h2>
+      <div class="calc-row">
+        <label>Filter Jurisdiction or State Code
+          <input id="stateFilter" type="text" placeholder="e.g. California, TX, FL...">
+        </label>
+      </div>
+      <p>
+        Download machine-readable files: <a href="us-hyperbaric-price-census-2026-state-summary.csv">State Summary CSV</a> &bull;
+        <a href="datapackage.json">Frictionless datapackage.json</a> &bull;
+        Research home: <a href="https://superhumanchambers.com/">Superhuman Chambers</a>.
+      </p>
+      <div class="table-wrap">
+        <table id="stateTable">
+          <thead>
+            <tr>
+              <th>Jurisdiction</th>
+              <th>Verified Locations</th>
+              <th>Per 100k Residents</th>
+              <th>Priced Providers</th>
+              <th>All-Tier Median</th>
+              <th>1.3-1.5 ATA Soft</th>
+              <th>2.0+ ATA Hard</th>
+              <th>Unpriced Rigid Share</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Alabama</strong> (<code>AL</code>)</td><td>39</td><td>0.75</td><td>4</td><td>$135.00</td><td>n < 3</td><td>n < 3</td><td>33.3%</td></tr><tr><td><strong>Alaska</strong> (<code>AK</code>)</td><td>5</td><td>0.68</td><td>2</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>66.7%</td></tr><tr><td><strong>Arizona</strong> (<code>AZ</code>)</td><td>111</td><td>1.46</td><td>22</td><td>$145.00</td><td>$90.00</td><td>$150.00</td><td>47.4%</td></tr><tr><td><strong>Arkansas</strong> (<code>AR</code>)</td><td>31</td><td>1.0</td><td>4</td><td>$75.00</td><td>$75.00</td><td>n < 3</td><td>-</td></tr><tr><td><strong>California</strong> (<code>CA</code>)</td><td>498</td><td>1.27</td><td>87</td><td>$172.50</td><td>$100.00</td><td>$222.50</td><td>57.5%</td></tr><tr><td><strong>Colorado</strong> (<code>CO</code>)</td><td>90</td><td>1.5</td><td>21</td><td>$120.00</td><td>$97.00</td><td>$205.00</td><td>65.0%</td></tr><tr><td><strong>Connecticut</strong> (<code>CT</code>)</td><td>31</td><td>0.84</td><td>4</td><td>$120.00</td><td>$115.00</td><td>n < 3</td><td>75.0%</td></tr><tr><td><strong>Delaware</strong> (<code>DE</code>)</td><td>20</td><td>1.89</td><td>2</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>District of Columbia</strong> (<code>DC</code>)</td><td>7</td><td>1.01</td><td>2</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>Florida</strong> (<code>FL</code>)</td><td>375</td><td>1.6</td><td>42</td><td>$154.50</td><td>$120.00</td><td>$200.00</td><td>47.8%</td></tr><tr><td><strong>Georgia</strong> (<code>GA</code>)</td><td>119</td><td>1.05</td><td>8</td><td>$89.50</td><td>$80.00</td><td>n < 3</td><td>71.4%</td></tr><tr><td><strong>Hawaii</strong> (<code>HI</code>)</td><td>22</td><td>1.54</td><td>1</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>100.0%</td></tr><tr><td><strong>Idaho</strong> (<code>ID</code>)</td><td>49</td><td>2.41</td><td>7</td><td>$150.00</td><td>$99.00</td><td>n < 3</td><td>20.0%</td></tr><tr><td><strong>Illinois</strong> (<code>IL</code>)</td><td>118</td><td>0.93</td><td>17</td><td>$150.00</td><td>$115.00</td><td>$217.50</td><td>42.9%</td></tr><tr><td><strong>Indiana</strong> (<code>IN</code>)</td><td>41</td><td>0.59</td><td>7</td><td>$175.00</td><td>n < 3</td><td>$350.00</td><td>16.7%</td></tr><tr><td><strong>Iowa</strong> (<code>IA</code>)</td><td>33</td><td>1.02</td><td>5</td><td>$100.00</td><td>$100.00</td><td>n < 3</td><td>100.0%</td></tr><tr><td><strong>Kansas</strong> (<code>KS</code>)</td><td>27</td><td>0.91</td><td>3</td><td>$82.00</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>Kentucky</strong> (<code>KY</code>)</td><td>39</td><td>0.85</td><td>4</td><td>$112.50</td><td>$100.00</td><td>n < 3</td><td>80.0%</td></tr><tr><td><strong>Louisiana</strong> (<code>LA</code>)</td><td>60</td><td>1.3</td><td>5</td><td>$100.00</td><td>n < 3</td><td>n < 3</td><td>57.1%</td></tr><tr><td><strong>Maine</strong> (<code>ME</code>)</td><td>18</td><td>1.27</td><td>2</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>Maryland</strong> (<code>MD</code>)</td><td>48</td><td>0.77</td><td>5</td><td>$150.00</td><td>$125.00</td><td>n < 3</td><td>83.3%</td></tr><tr><td><strong>Massachusetts</strong> (<code>MA</code>)</td><td>32</td><td>0.45</td><td>6</td><td>$144.50</td><td>$125.00</td><td>n < 3</td><td>25.0%</td></tr><tr><td><strong>Michigan</strong> (<code>MI</code>)</td><td>68</td><td>0.67</td><td>4</td><td>$100.00</td><td>$125.00</td><td>n < 3</td><td>-</td></tr><tr><td><strong>Minnesota</strong> (<code>MN</code>)</td><td>49</td><td>0.84</td><td>8</td><td>$105.00</td><td>$105.00</td><td>n < 3</td><td>50.0%</td></tr><tr><td><strong>Mississippi</strong> (<code>MS</code>)</td><td>16</td><td>0.54</td><td>2</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>Missouri</strong> (<code>MO</code>)</td><td>57</td><td>0.91</td><td>5</td><td>$99.00</td><td>n < 3</td><td>n < 3</td><td>80.0%</td></tr><tr><td><strong>Montana</strong> (<code>MT</code>)</td><td>13</td><td>1.14</td><td>4</td><td>$127.50</td><td>n < 3</td><td>n < 3</td><td>33.3%</td></tr><tr><td><strong>Nebraska</strong> (<code>NE</code>)</td><td>25</td><td>1.24</td><td>2</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>Nevada</strong> (<code>NV</code>)</td><td>57</td><td>1.74</td><td>8</td><td>$185.00</td><td>n < 3</td><td>$150.00</td><td>46.2%</td></tr><tr><td><strong>New Hampshire</strong> (<code>NH</code>)</td><td>18</td><td>1.27</td><td>3</td><td>$130.00</td><td>n < 3</td><td>n < 3</td><td>33.3%</td></tr><tr><td><strong>New Jersey</strong> (<code>NJ</code>)</td><td>84</td><td>0.88</td><td>6</td><td>$160.00</td><td>$139.00</td><td>n < 3</td><td>66.7%</td></tr><tr><td><strong>New Mexico</strong> (<code>NM</code>)</td><td>18</td><td>0.85</td><td>4</td><td>$102.50</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>New York</strong> (<code>NY</code>)</td><td>159</td><td>0.79</td><td>12</td><td>$150.00</td><td>$125.00</td><td>n < 3</td><td>81.0%</td></tr><tr><td><strong>North Carolina</strong> (<code>NC</code>)</td><td>71</td><td>0.63</td><td>8</td><td>$125.00</td><td>$149.00</td><td>n < 3</td><td>63.6%</td></tr><tr><td><strong>North Dakota</strong> (<code>ND</code>)</td><td>16</td><td>2.0</td><td>2</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>100.0%</td></tr><tr><td><strong>Ohio</strong> (<code>OH</code>)</td><td>64</td><td>0.54</td><td>3</td><td>$89.00</td><td>n < 3</td><td>n < 3</td><td>100.0%</td></tr><tr><td><strong>Oklahoma</strong> (<code>OK</code>)</td><td>43</td><td>1.04</td><td>4</td><td>$85.00</td><td>n < 3</td><td>n < 3</td><td>80.0%</td></tr><tr><td><strong>Oregon</strong> (<code>OR</code>)</td><td>63</td><td>1.47</td><td>11</td><td>$127.00</td><td>$100.00</td><td>$167.00</td><td>37.5%</td></tr><tr><td><strong>Pennsylvania</strong> (<code>PA</code>)</td><td>116</td><td>0.89</td><td>14</td><td>$99.50</td><td>$94.50</td><td>n < 3</td><td>25.0%</td></tr><tr><td><strong>Rhode Island</strong> (<code>RI</code>)</td><td>2</td><td>0.18</td><td>0</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>South Carolina</strong> (<code>SC</code>)</td><td>46</td><td>0.83</td><td>8</td><td>$99.50</td><td>$99.50</td><td>n < 3</td><td>33.3%</td></tr><tr><td><strong>South Dakota</strong> (<code>SD</code>)</td><td>10</td><td>1.07</td><td>1</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>Tennessee</strong> (<code>TN</code>)</td><td>60</td><td>0.82</td><td>7</td><td>$100.00</td><td>$100.00</td><td>n < 3</td><td>77.8%</td></tr><tr><td><strong>Texas</strong> (<code>TX</code>)</td><td>320</td><td>1.01</td><td>33</td><td>$160.00</td><td>$94.50</td><td>$250.00</td><td>52.6%</td></tr><tr><td><strong>Utah</strong> (<code>UT</code>)</td><td>78</td><td>2.2</td><td>19</td><td>$137.00</td><td>$100.00</td><td>$189.50</td><td>46.2%</td></tr><tr><td><strong>Vermont</strong> (<code>VT</code>)</td><td>6</td><td>0.93</td><td>1</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>Virginia</strong> (<code>VA</code>)</td><td>63</td><td>0.71</td><td>6</td><td>$162.00</td><td>$112.50</td><td>n < 3</td><td>85.7%</td></tr><tr><td><strong>Washington</strong> (<code>WA</code>)</td><td>80</td><td>1.0</td><td>21</td><td>$110.00</td><td>$105.00</td><td>$217.50</td><td>25.0%</td></tr><tr><td><strong>West Virginia</strong> (<code>WV</code>)</td><td>8</td><td>0.45</td><td>0</td><td>n < 3</td><td>n < 3</td><td>n < 3</td><td>-</td></tr><tr><td><strong>Wisconsin</strong> (<code>WI</code>)</td><td>38</td><td>0.64</td><td>6</td><td>$110.00</td><td>$80.00</td><td>n < 3</td><td>66.7%</td></tr><tr><td><strong>Wyoming</strong> (<code>WY</code>)</td><td>2</td><td>0.34</td><td>3</td><td>$100.00</td><td>n < 3</td><td>n < 3</td><td>-</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      CC-BY-4.0 License &bull; Superhuman Chambers Hardware &amp; Market Research Group (<a href="https://superhumanchambers.com/">superhumanchambers.com</a>).
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var input = document.getElementById("stateFilter");
+      var rows = Array.prototype.slice.call(document.querySelectorAll("#stateTable tbody tr"));
+      input.addEventListener("input", function () {
+        var q = (input.value || "").toLowerCase().trim();
+        rows.forEach(function (tr) {
+          tr.style.display = (!q || tr.textContent.toLowerCase().indexOf(q) !== -1) ? "" : "none";
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

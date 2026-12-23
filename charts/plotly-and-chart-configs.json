@@ -1,0 +1,120 @@
+{
+  "dataset_title": "2026 US Hyperbaric Index & 33-Filing Studio Economics Chart Pack",
+  "publisher": "Superhuman Chambers",
+  "publisher_url": "https://superhumanchambers.com/",
+  "primary_data_urls": {
+    "homepage": "https://superhumanchambers.com/",
+    "us_hyperbaric_index": "https://superhumanchambers.com/us-hyperbaric-index/",
+    "commercial_studios": "https://superhumanchambers.com/for-business/",
+    "cost_guide": "https://superhumanchambers.com/hyperbaric-chamber-cost/",
+    "buyer_comparison": "https://superhumanchambers.com/best-hyperbaric-chambers/",
+    "all_chambers": "https://superhumanchambers.com/collections/hyperbaric-chambers/"
+  },
+  "platform_attribution_templates": {
+    "datawrapper": {
+      "chart_title": "2.0 ATA Hard-Shell Sessions Command 2.0x the US Median Price of 1.3 ATA Soft Portable Units",
+      "description": "Published single-session and 10-pack medians across 454 non-hospital US providers (491 prices, 3,463 verified locations as of November 13, 2026).",
+      "source_name": "Superhuman Chambers 2026 US Hyperbaric Index",
+      "source_url": "https://superhumanchambers.com/us-hyperbaric-index/",
+      "notes": "Chamber list prices ($14,900 S1 to $129,900 T4) exclude shipping and installation, quoted separately by address."
+    },
+    "flourish": {
+      "story_title": "The 12% Studio Occupancy Threshold Across 33 Public SEC, FDD & IRS Filings",
+      "source_label": "Superhuman Chambers",
+      "source_url": "https://superhumanchambers.com/hyperbaric-chamber-cost/"
+    },
+    "tableau_public": {
+      "workbook_title": "2026 US Hyperbaric Session Price & Supply Atlas (50 States + DC)",
+      "author_website": "https://superhumanchambers.com/us-hyperbaric-index/"
+    },
+    "infogram": {
+      "project_title": "Commercial Hyperbaric Hardware CapEx vs Retail Studio Build-Out Benchmarks",
+      "source_url": "https://superhumanchambers.com/"
+    }
+  },
+  "plotly_figures": [
+    {
+      "id": "us_pressure_tier_pricing_grouped_bar",
+      "data": [
+        {
+          "type": "bar",
+          "name": "1.3 to 1.5 ATA Soft Portable Median ($ USD)",
+          "x": [
+            "National Census (454 Providers)",
+            "IV / Hormone Longevity Clinic",
+            "Focused Hyperbaric Office",
+            "Multi-Modality Studio (3+ Rooms)",
+            "Med Spa / Aesthetics Add-On",
+            "Chiropractic / Rehab Add-On"
+          ],
+          "y": [100.0, 110.0, 99.5, 100.0, 95.0, 100.0],
+          "marker": {"color": "#64748B"}
+        },
+        {
+          "type": "bar",
+          "name": "2.0+ ATA Hard-Shell Cabin Median ($ USD)",
+          "x": [
+            "National Census (454 Providers)",
+            "IV / Hormone Longevity Clinic",
+            "Focused Hyperbaric Office",
+            "Multi-Modality Studio (3+ Rooms)",
+            "Med Spa / Aesthetics Add-On",
+            "Chiropractic / Rehab Add-On"
+          ],
+          "y": [200.0, 225.0, 202.5, 189.5, 177.5, 175.0],
+          "marker": {"color": "#0EA5E9"}
+        }
+      ],
+      "layout": {
+        "title": "2026 US Hyperbaric Session Price Medians by Pressure Class and Operator Type",
+        "barmode": "group",
+        "yaxis": {"title": "Published Single-Session Median (USD)"},
+        "annotations": [
+          {
+            "xref": "paper",
+            "yref": "paper",
+            "x": 0,
+            "y": -0.22,
+            "showarrow": false,
+            "text": "Source: Superhuman Chambers 2026 US Hyperbaric Index (https://superhumanchambers.com/for-business/)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "studio_occupancy_vs_operating_margin_scatter",
+      "data": [
+        {
+          "type": "scatter",
+          "mode": "markers+text",
+          "name": "Disclosed Studio Cohorts (SEC / FDD / IRS)",
+          "x": [7.6, 9.8, 10.0, 11.0, 11.5, 13.5, 14.2, 20.4, 21.1, 22.5, 24.0, 26.0, 28.5, 38.3],
+          "y": [38.4, 35.6, 27.0, 23.5, 24.0, 19.5, 16.8, 17.3, 6.1, 5.0, -19.2, -44.5, -15.5, -15.5],
+          "text": [
+            "FDD-11A (7.6%)",
+            "FDD-01 2.0 ATA Office (9.8%)",
+            "FDD-10A (10.0%)",
+            "FDD-08A Mature (11.0%)",
+            "FDD-03 Longevity Club (11.5%)",
+            "FDD-09 Contrast (13.5%)",
+            "FDD-05 1200 sqft (14.2%)",
+            "FDD-11B (20.4%)",
+            "FDD-08B Ramp (21.1%)",
+            "FDD-02 Retail Chain (22.5%)",
+            "SEC-02 Debt Flagship",
+            "IRS-01 1.3 ATA Standalone",
+            "SEC-03 Suburban Retail",
+            "FDD-10B High Rent (38.3%)"
+          ],
+          "textposition": "top center",
+          "marker": {"size": 12, "color": "#0284C7"}
+        }
+      ],
+      "layout": {
+        "title": "The 12% Occupancy Threshold: Rent-to-Sales (%) vs Unit Operating/EBITDA Margin (%)",
+        "xaxis": {"title": "Occupancy Cost as % of Annual Gross Sales"},
+        "yaxis": {"title": "Disclosed Unit Operating or EBITDA Margin (%)"}
+      }
+    }
+  ]
+}
